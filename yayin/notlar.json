@@ -1,0 +1,5 @@
+{
+ "tr": "v1.0.35 — Acil düzeltme: v1.0.34 güncellemesinden sonra masaüstünde kayıtlar görünmüyordu (program başlangıç dosyası yüklenemiyordu). Kayıtlarınız hiç silinmedi; bu güncellemeyle hepsi yeniden görünür ve telefon eşitlemesi kaldığı yerden devam eder. Bundan sonra böyle bir başlangıç hatasında program boş açılmaz, kayıtların güvende olduğunu söyler ve önceki çalışan sürüme döner.",
+ "en": "v1.0.35 — Urgent fix: after the v1.0.34 update, records were not shown on the desktop (the program's startup file could not load). No records were deleted; with this update they all appear again and phone synchronization resumes. From now on, in such a startup failure the program does not open empty; it states that the records are safe and returns to the previous working version.",
+ "ar": "v1.0.35 — إصلاح عاجل: بعد تحديث v1.0.34 لم تكن السجلات تظهر على الحاسوب (تعذّر تحميل ملف بدء تشغيل البرنامج). لم يُحذف أي سجل؛ ومع هذا التحديث تظهر جميعها مجددًا وتُستأنف المزامنة مع الهاتف. ومن الآن فصاعدًا، عند حدوث خلل كهذا لا يفتح البرنامج فارغًا، بل يوضح أن السجلات محفوظة ويعود إلى الإصدار السابق العامل."
+}
