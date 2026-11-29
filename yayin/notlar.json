@@ -1,0 +1,5 @@
+{
+ "tr": "v1.0.38 — Klavyeyle işi kopyala / yapıştır: fare bir işin üzerindeyken Ctrl+C'ye basın (gün tek işliyse fare gerekmez; satırın üzerindeyse yalnız o satır kopyalanır), başka bir güne geçip Ctrl+V'ye basın — iş o güne soru sorulmadan eklenir. Yazı kutularında Ctrl+C / Ctrl+V her zamanki gibi çalışır. Kayıtlar korunur.",
+ "en": "v1.0.38 — Copy / paste an entry with the keyboard: press Ctrl+C with the mouse over an entry (no mouse needed if the day has a single entry; over a line copies only that line), go to another day and press Ctrl+V — the entry is added to that day without a confirmation prompt. In text boxes Ctrl+C / Ctrl+V work as usual. Records are kept.",
+ "ar": "v1.0.38 — نسخ / لصق العمل بلوحة المفاتيح: اضغط Ctrl+C والمؤشر فوق العمل (لا حاجة للمؤشر إذا كان في اليوم عمل واحد؛ وفوق سطر يُنسخ ذلك السطر فقط)، ثم انتقل إلى يوم آخر واضغط Ctrl+V — فيُضاف العمل إلى ذلك اليوم دون سؤال. في مربعات النص يعمل Ctrl+C / Ctrl+V كالمعتاد. تبقى السجلات محفوظة."
+}
