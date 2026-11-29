@@ -1,0 +1,5 @@
+{
+ "tr": "v1.0.36 — \"Bugünün rapor taslağı hazır\" hatırlatması artık her gün kendiliğinden çıkmaz; varsayılan olarak kapalıdır. İsteyen Ayarlar › Verimlilik bölümünden yeniden açabilir. Rapor taslağı Rapor ekranından her zaman elle açılabilir.",
+ "en": "v1.0.36 — The \"Today's report draft is ready\" reminder no longer appears automatically every day; it is disabled by default. It can be re-enabled under Settings › Productivity. The report draft remains available at any time from the Report screen.",
+ "ar": "v1.0.36 — لم يعد تنبيه «مسودة تقرير اليوم جاهزة» يظهر تلقائيًا كل يوم؛ وهو معطَّل افتراضيًا. يمكن إعادة تفعيله من الإعدادات › الإنتاجية. وتبقى مسودة التقرير متاحة في أي وقت من شاشة التقرير."
+}
