@@ -1,0 +1,5 @@
+{
+ "tr": "v1.0.44 — Telefon: çevrimdışı çeviri ve OCR paketleri artık bütün uygulamalarda ORTAK klasörden çalışır (/sdcard/ClaudeCevrimdisiPaketler). Paketler bilgisayardan USB ile konmuşsa ya da başka bir uygulama (Kitaplık, Falcon Ofis) indirmişse Ofis Günlüğü hiçbir şey indirmez. Bunun için bir kez «Tüm dosyalara erişim» izni gerekir; izin yoksa eskisi gibi kendi içine indirir.",
+ "en": "v1.0.44 — Phone: offline translation and OCR packs now run from a SHARED folder for all apps (/sdcard/ClaudeCevrimdisiPaketler). If the packs were copied from a computer over USB or another app (Kitaplık, Falcon Ofis) downloaded them, Office Journal downloads nothing. This needs the «All files access» permission once; without it, it downloads into its own storage as before.",
+ "ar": "v1.0.44 — الهاتف: حزم الترجمة والتعرّف الضوئي على النصوص دون اتصال تعمل الآن من مجلد مشترك لجميع التطبيقات (/sdcard/ClaudeCevrimdisiPaketler). إذا نُسخت الحزم من الحاسوب عبر USB أو نزّلها تطبيق آخر (Kitaplık، Falcon Ofis) فلا تُنزّل يوميات المكتب شيئًا. يلزم لذلك منح إذن «الوصول إلى جميع الملفات» مرة واحدة؛ ومن دونه تُنزّلها داخل تخزينها كما في السابق."
+}
