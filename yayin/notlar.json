@@ -1,0 +1,5 @@
+{
+ "tr": "v1.0.42 — Düzeltme: Ay ekranındaki “Bu ayın raporu” düğmesi, Rapor sekmesi Ayarlar › Modüller'den kapalıyken ana sayfaya atıyordu. Artık düğmeler (Bu ayın raporu, hızlı rapor, antet değiştir) sekme kapalı olsa da raporu açar. Kayıtlarınıza dokunulmadı.",
+ "en": "v1.0.42 — Fix: the “This month's report” button on the Month screen jumped back to the home screen when the Report tab was turned off in Settings › Modules. These buttons (this month's report, quick report, change letterhead) now open the report even when the tab is hidden. Your records are untouched.",
+ "ar": "v1.0.42 — إصلاح: كان زر «تقرير هذا الشهر» في شاشة الشهر يعيد المستخدم إلى الشاشة الرئيسية عند إيقاف تبويب التقرير من الإعدادات › الوحدات. أصبحت هذه الأزرار (تقرير هذا الشهر، التقرير السريع، تغيير الترويسة) تفتح التقرير حتى لو كان التبويب مخفياً. سجلاتكم لم تتأثر."
+}
