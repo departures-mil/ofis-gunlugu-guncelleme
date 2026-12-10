@@ -1,0 +1,143 @@
+# Ofis Günlüğü — güncelleme yayını (herkese açık güncelleme deposu: departures-mil/ofis-gunlugu-guncelleme)
+# Kaynak kod ÖZEL depodadır (departures-mil/ofis-gunlugu); oradaki `python3 tools/yayin.py github` bu depoya yalnız
+# yayın girdilerini gönderir (girdi dalı, her yayında tek commit):
+#   yayin/paket.zip + imza.json (program sahibinin ECDSA imzası) + notlar.json, yayin/telefon.apk + apk.json (ofis.jks imzalı),
+#   kurulum/ (Windows kurulum dosyasını derlemek için main.js kabuğu, package-lock.json, NSIS betiği).
+# Burada: denetim (test) → Windows kurulum dosyası → ortak-cekirdek reusable-release (son 5 sürüm için FCD1 yamaları,
+# CI içinde doğrulama, %70 kuralı, latest.json) → "ham" dalı (telefonların CORS'suz indirebilmesi için raw kopyalar).
+# Kayıtlar, yedekler ve eşitleme kodları bu depoya ASLA gelmez.
+name: Yayin
+
+on:
+  push:
+    branches: [girdi]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yayin
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Yayin girdilerini denetle (imza, SHA-256, surumler, yama uygulayici)
+        run: node test/denetim.js
+
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.ver.outputs.version }}
+      extra: ${{ steps.ver.outputs.extra }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - id: ver
+        name: Surum ve latest.json ek alanlari
+        run: |
+          node -e '
+            const fs = require("fs");
+            const im = JSON.parse(fs.readFileSync("yayin/imza.json", "utf8"));
+            const ap = JSON.parse(fs.readFileSync("yayin/apk.json", "utf8"));
+            const pk = JSON.parse(require("child_process").execSync("unzip -p yayin/paket.zip package.json").toString());
+            const extra = { build: im.version, minNative: pk.ogNative || 15, apkCode: ap.code, sig: { "win-app": im.sig } };
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, "version=" + im.label.replace(/^v/, "") + "\nextra=" + JSON.stringify(extra) + "\n");'
+      - name: Program klasoru
+        run: |
+          mkdir app && cd app
+          unzip -q ../yayin/paket.zip
+          cp ../kurulum/main.js ../kurulum/package-lock.json .
+          mkdir -p tools installer && cp ../kurulum/tools/* tools/ && cp -r ../kurulum/installer/* installer/
+          npm ci --no-audit --no-fund
+          npx electron-builder --win dir --x64 --publish never -c.win.target=dir
+          ls dist
+      - name: Kurulum dosyasi (NSIS, uzerine kurulur)
+        run: |
+          sudo apt-get install -y -q nsis >/dev/null
+          V="${{ steps.ver.outputs.version }}"
+          PN=$(node -p "require('./app/package.json').build.productName")
+          cd app/installer
+          sed -i -e "s|^!define PRODUCT .*|!define PRODUCT \"Ofis Günlüğü\"|" \
+                 -e "s|^!define EXE .*|!define EXE \"$PN.exe\"|" \
+                 -e "s|^!define VERSION .*|!define VERSION \"$V\"|" \
+                 -e "s|^VIProductVersion .*|VIProductVersion \"$V.0\"|" ofis-gunlugu.nsi
+          mkdir -p "$GITHUB_WORKSPACE/release"
+          LC_ALL=C.UTF-8 makensis -V2 -DSRC="$GITHUB_WORKSPACE/app/dist/win-unpacked" \
+            -DOUT="$GITHUB_WORKSPACE/release/Ofis-Gunlugu-Setup-$V.exe" ofis-gunlugu.nsi
+      - name: Yayin dosyalari
+        run: |
+          cp yayin/paket.zip release/paket.zip
+          cp yayin/telefon.apk release/telefon.apk
+          ls -la release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-ofis
+          path: release/
+          retention-days: 3
+
+  release:
+    needs: [test, build]
+    permissions:
+      contents: write
+    uses: departures-mil/ortak-cekirdek/.github/workflows/reusable-release.yml@main
+    with:
+      app_id: ofis-gunlugu
+      version: ${{ needs.build.outputs.version }}
+      file_prefix: OfisGunlugu
+      files: |
+        win-app=paket.zip
+        win-setup=Ofis-Gunlugu-Setup-*.exe
+        android=telefon.apk
+      notes_json: yayin/notlar.json
+      manifest_extra_json: ${{ needs.build.outputs.extra }}
+      release_title: Ofis Günlüğü v${{ needs.build.outputs.version }}
+      core_ref: main
+
+  ham:
+    # Telefonlar GitHub sürüm dosyalarını tarayıcı (CORS) kısıtı yüzünden doğrudan indiremez; raw.githubusercontent.com
+    # CORS'a açıktır. Son sürümün latest.json'u, paketi, APK'sı ve yamaları "ham" dalına tek commit olarak konur.
+    needs: [build, release]
+    if: always() && needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Son surumun dosyalarini indir
+        run: |
+          set -euo pipefail
+          T="v${{ needs.build.outputs.version }}"
+          mkdir ham && cd ham
+          gh release download "$T" --repo "$GITHUB_REPOSITORY" --pattern 'latest.json' --pattern '*-win-app.zip' \
+            --pattern '*-android.apk' --pattern '*win-app.patch-from-*' --pattern '*android.patch-from-*'
+          node -e '
+            const fs = require("fs"), crypto = require("crypto");
+            const j = JSON.parse(fs.readFileSync("latest.json", "utf8"));
+            for (const ch of ["win-app", "android"]) {
+              const a = j.assets[ch]; if (!a) throw new Error("kanal yok " + ch);
+              const all = [[a.file, a.sha256], ...Object.values(a.patches || {}).map(p => [p.file, p.sha256])];
+              for (const [f, s] of all) {
+                const h = crypto.createHash("sha256").update(fs.readFileSync(f)).digest("hex");
+                if (h !== s) throw new Error("sha " + f);
+                console.log("ok", f);
+              }
+            }'
+          printf '# Ofis Günlüğü — son sürümün ham kopyaları\nBu dal her yayında yeniden yazılır (telefonlar buradan indirir). Elle değiştirmeyin.\n' > README.md
+      - name: ham dalina yaz
+        run: |
+          set -euo pipefail
+          cd ham
+          git init -q -b ham
+          git config user.name "ofis-gunlugu-yayin"
+          git config user.email "ofis-gunlugu-yayin@users.noreply.github.com"
+          git add -A
+          git commit -q -m "ham: v${{ needs.build.outputs.version }}"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ham
+          echo "::notice::ham dalı v${{ needs.build.outputs.version }} ile güncellendi"
