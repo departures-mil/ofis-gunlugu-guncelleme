@@ -1,0 +1,5 @@
+{
+ "tr": "Aylık rapor Arapça ve varsayılan antetle önizlenir. Son rapor seçimleri kaydedilir. Telefondan silinen sürekli iş, silinen gün için yeniden oluşturulmaz.",
+ "en": "Monthly reports open in Arabic with the default letterhead. Recent report choices are saved. Deleting a recurring entry on mobile skips the deleted day.",
+ "ar": "تُعرض معاينة التقرير الشهري بالعربية مع الترويسة الافتراضية. تُحفظ آخر اختيارات التقرير. لا يتكرر السجل المحذوف من الهاتف في اليوم نفسه."
+}
