@@ -1,0 +1,5 @@
+{
+ "ar": "يعرض زر التحديث وشريط التقدم الآن النسبة نفسها أثناء التنزيل. لم تعد النسبة تتجاوز 100٪ عند ورود حجم غير صحيح للملف.",
+ "en": "The update button and progress bar now show the same percentage. Incorrect download sizes no longer cause progress to exceed 100%.",
+ "tr": "Güncelleme indirilirken üst düğme ve ilerleme çubuğu artık aynı yüzdeyi gösteriyor. İndirme boyutu hatalı bildirildiğinde yüzde 100’ü aşmıyor."
+}
