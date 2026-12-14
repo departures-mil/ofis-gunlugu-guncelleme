@@ -56,7 +56,11 @@ jobs:
           unzip -q ../yayin/paket.zip
           cp ../kurulum/main.js ../kurulum/package-lock.json .
           mkdir -p tools installer && cp ../kurulum/tools/* tools/ && cp -r ../kurulum/installer/* installer/
-          npm ci --no-audit --no-fund
+          # Registry may no longer serve this exact transitive tarball. Seed npm's cache
+          # with the original archive after comparing it with the unmodified lockfile.
+          node -e 'const fs=require("fs"),c=require("crypto"),l=require("./package-lock.json"); const p=l.packages["node_modules/resolve-alpn"]; const sum="sha512-"+c.createHash("sha512").update(fs.readFileSync("../test/vendor/resolve-alpn-1.2.2.tgz")).digest("base64"); if(p.version!=="1.2.2" || p.integrity!==sum) throw Error("npm archive integrity")'
+          npm cache add ../test/vendor/resolve-alpn-1.2.2.tgz
+          npm ci --prefer-offline --no-audit --no-fund
           npx electron-builder --win dir --x64 --publish never -c.win.target=dir
           ls dist
       - name: Kurulum dosyasi (NSIS, uzerine kurulur)
