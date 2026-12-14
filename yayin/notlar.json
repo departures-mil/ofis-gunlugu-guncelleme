@@ -1,5 +1,5 @@
 {
- "tr": "Windows’ta bir işe sağ tıklayın, Android’de basılı tutun ve sıra numarasını girin. Aradaki işler otomatik kayar. Günlük çeviri tek istekte işlenir ve beklerken özgün metin görünür.",
- "en": "Right-click a job on Windows or press and hold on Android to enter its position. Other jobs shift automatically. Day translation uses one request and shows the original text while it works.",
- "ar": "انقر بزر الفأرة الأيمن على العمل في ويندوز أو اضغط عليه مطولًا في أندرويد لإدخال ترتيبه. تُزاح الأعمال الأخرى تلقائيًا. تعرض ترجمة اليوم النص الأصلي أثناء انتظار طلب الترجمة."
+ "tr": "Android’de sıra numarası için küçük bir kutu gösterilir. Günlük çeviri arka planda sürer, tamamlanınca önizleme güncellenir. Uygun olduğunda kurulu hızlı çeviri motoru kullanılır.",
+ "en": "Android shows a compact position dialog. Day translation continues while the preview is open, and uses the installed fast engine when available.",
+ "ar": "أصبحت نافذة ترتيب العمل على أندرويد صغيرة. تستمر ترجمة اليوم في الخلفية وتُحدّث المعاينة عند اكتمالها، ويُستخدم محرك الترجمة السريع المثبت عند توفره."
 }

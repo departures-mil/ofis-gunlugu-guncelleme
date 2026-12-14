@@ -1,8 +1,8 @@
 {
- "version": 122,
- "label": "v1.2.2",
- "name": "Ofis Günlüğü v1.2.2",
- "size": 12848712,
- "sha256": "7ebcc8a3a7909c718aedbf8263a071243279eb700ead3106ff727ee101814928",
- "sig": "MEUCIFNZbonOrWPcUgi9UQ3nPdohjm01ztV2MizOTeZWWbPEAiEA2Orf4MhTneMhVEll8ASBwZX0gfHkeu3Os940ux0F1oQ="
+ "version": 123,
+ "label": "v1.2.3",
+ "name": "Ofis Günlüğü v1.2.3",
+ "size": 12849433,
+ "sha256": "3d0ac8238e40650dc22d5273b6410d82098029e7b73d889401a0561a8f98f7e9",
+ "sig": "MEQCICDA1eTFLxnJ0scRV+93y6ik+VU3NCfsJ3oVPWhJbG9IAiA6z0n+KA7LB80lQRmmTjLhldFQDjn8v1AVvIEvQte5jg=="
 }
