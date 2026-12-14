@@ -1,5 +1,5 @@
 {
- "tr": "Ofis Günlüğü Windows çevirileri Qwen3.5 9B Q4_K_M modelini kullanır. LM Studio’ya erişilemezse uygulamanın kurulu çevrimdışı çevirisi devreye girer.",
- "en": "Office Journal translation on Windows uses Qwen3.5 9B Q4_K_M. If LM Studio is unavailable, the installed offline translator takes over.",
- "ar": "تستخدم ترجمات يوميات المكتب على ويندوز نموذج Qwen3.5 9B Q4_K_M. وعند تعذّر الوصول إلى LM Studio تُستخدم الترجمة المحلية المثبتة."
+ "tr": "Windows’ta Ofis Günlüğü Qwen3.5 9B Q4_K_M modelini LM Studio olmadan, mevcut GGUF ve ortak yerel llama.cpp motoruyla çalıştırır.",
+ "en": "On Windows, Office Journal runs Qwen3.5 9B Q4_K_M without LM Studio by using the existing GGUF and shared local llama.cpp runtime.",
+ "ar": "تستخدم يوميات المكتب على ويندوز نموذج Qwen3.5 9B Q4_K_M دون الحاجة إلى LM Studio، وذلك عبر ملف GGUF الموجود ومحرك llama.cpp المحلي المشترك."
 }
