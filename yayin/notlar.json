@@ -1,5 +1,5 @@
 {
- "tr": "Çeviri sırasında geçen süre ve tahmini kalan süre görünür. Tahmin dolarsa çeviri devam eder. Windows’ta Türkçe–Arapça gün çevirisi uygun LM Studio modelini kullanabilir.",
- "en": "Translation shows elapsed and estimated remaining time. It continues when the estimate is exceeded. Turkish-to-Arabic day translation can use a compatible LM Studio model on Windows.",
- "ar": "تعرض الترجمة الوقت المنقضي والوقت المتبقي تقديرياً، وتستمر عند تجاوز التقدير. يمكن لترجمة السجل اليومي من التركية إلى العربية استخدام نموذج مناسب في LM Studio على ويندوز."
+ "tr": "Ofis Günlüğü Windows çevirileri Qwen3.5 9B Q4_K_M modelini kullanır. LM Studio’ya erişilemezse uygulamanın kurulu çevrimdışı çevirisi devreye girer.",
+ "en": "Office Journal translation on Windows uses Qwen3.5 9B Q4_K_M. If LM Studio is unavailable, the installed offline translator takes over.",
+ "ar": "تستخدم ترجمات يوميات المكتب على ويندوز نموذج Qwen3.5 9B Q4_K_M. وعند تعذّر الوصول إلى LM Studio تُستخدم الترجمة المحلية المثبتة."
 }
