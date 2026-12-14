@@ -1,5 +1,5 @@
 {
- "tr": "Android’de sıra numarası için küçük bir kutu gösterilir. Günlük çeviri arka planda sürer, tamamlanınca önizleme güncellenir. Uygun olduğunda kurulu hızlı çeviri motoru kullanılır.",
- "en": "Android shows a compact position dialog. Day translation continues while the preview is open, and uses the installed fast engine when available.",
- "ar": "أصبحت نافذة ترتيب العمل على أندرويد صغيرة. تستمر ترجمة اليوم في الخلفية وتُحدّث المعاينة عند اكتمالها، ويُستخدم محرك الترجمة السريع المثبت عند توفره."
+ "tr": "Çeviri sırasında geçen süre ve tahmini kalan süre görünür. Tahmin dolarsa çeviri devam eder. Windows’ta Türkçe–Arapça gün çevirisi uygun LM Studio modelini kullanabilir.",
+ "en": "Translation shows elapsed and estimated remaining time. It continues when the estimate is exceeded. Turkish-to-Arabic day translation can use a compatible LM Studio model on Windows.",
+ "ar": "تعرض الترجمة الوقت المنقضي والوقت المتبقي تقديرياً، وتستمر عند تجاوز التقدير. يمكن لترجمة السجل اليومي من التركية إلى العربية استخدام نموذج مناسب في LM Studio على ويندوز."
 }
