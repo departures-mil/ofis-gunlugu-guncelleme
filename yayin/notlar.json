@@ -1,5 +1,5 @@
 {
- "tr": "Günü çevir ve listele ekranında özgün metni ve çeviriyi yan yana karşılaştırın. Sayı, saat ve cihaz kodu farklarını görün, gerektiğinde yalnızca ilgili satırı yeniden çevirin.",
- "en": "Compare source and translation side by side in the daily translation window. See changed numbers, times or device codes, and retranslate an individual row.",
- "ar": "قارن النص الأصلي والترجمة جنبًا إلى جنب في نافذة الترجمة اليومية. راجع تغييرات الأرقام والأوقات ورموز الأجهزة وأعد ترجمة سطر واحد."
+ "tr": "Windows’ta kartı sol tuşla sürükleyip istediğiniz sıraya bırakabilirsiniz.",
+ "en": "Drag an entry with the left mouse button to change its position on Windows.",
+ "ar": "اسحب بطاقة العمل بزر الفأرة الأيسر لتغيير ترتيبها على ويندوز."
 }
