@@ -1,5 +1,5 @@
 {
- "tr": "Ayarlar’daki kelime düzeltmeleri çeviri dili ayarının hemen altına taşındı. Türkçe “kardeş” Arapçada “أخ” olarak korunur; kendi karşılıklarınızı sözlüğe ekleyebilirsiniz.",
- "en": "Word corrections are now directly below the translation language setting. Turkish “kardeş” uses “أخ” in Arabic, and you can add your own preferred terms.",
- "ar": "أصبحت تصحيحات الكلمات تحت إعداد لغة الترجمة مباشرةً. تُستخدم «أخ» لترجمة «kardeş»، ويمكنك إضافة مقابلاتك المفضلة."
+ "ar": "يؤدي حذف مهمة متكررة مكتملة إلى إخفائها من اليوم المحدد فقط مع الاحتفاظ بالسجلات السابقة وإيقاف تكرارها.",
+ "en": "Deleting a completed recurring task removes it from the selected day only, keeps prior records and prevents it from recurring.",
+ "tr": "Bitti olarak işaretlenen sürekli işi silince yalnızca seçili günün kaydı gizlenir. Geçmiş kayıtlar korunur ve iş tekrar oluşmaz."
 }
