@@ -1,0 +1,5 @@
+{
+ "tr": "Kaydedilen Ofis Günlüğü değişiklikleri eşleşmiş telefon ve bilgisayar arasında Wi-Fi üzerinden otomatik iletilir. Bağlantı kesilirse bekleyen ekler yeniden denenir.",
+ "en": "Saved Office Diary edits sync automatically over Wi-Fi between paired devices. Pending attachments are retried after reconnecting.",
+ "ar": "تتم مزامنة تعديلات سجل المكتب المحفوظة تلقائيًا بين الأجهزة المقترنة عبر Wi-Fi. يُعاد إرسال المرفقات المعلّقة عند استعادة الاتصال."
+}
