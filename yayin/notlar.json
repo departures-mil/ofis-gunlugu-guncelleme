@@ -1,5 +1,5 @@
 {
- "tr": "Ayarlar sekmeleri dar ekranlarda alt satıra geçer. Yeni sürüm üst şeritte sade biçimde gösterilir. Kısayol başlıkları bilgisayar ve telefon arasında eşitlenir.",
- "en": "Settings tabs wrap on narrow screens. Available updates appear in the toolbar. Shortcut titles sync across devices.",
- "ar": "تلتف تبويبات الإعدادات على الشاشات الصغيرة ويظهر التحديث في الشريط العلوي. تتم مزامنة أسماء الاختصارات بين الأجهزة."
+ "tr": "Eşitleme son kaydedilen kısayol listesini adı, sırası ve görünürlüğüyle birlikte uygular.",
+ "en": "Sync uses the most recently edited shortcut list, including names, order and visibility.",
+ "ar": "تتم مزامنة آخر قائمة اختصارات تم تعديلها بما فيها الأسماء والترتيب والظهور."
 }
