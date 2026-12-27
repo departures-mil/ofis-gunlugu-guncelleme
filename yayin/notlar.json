@@ -1,5 +1,5 @@
 {
- "tr": "Admin ile iletişim ayrı sekmeye taşındı. Tüm kısayollar tek seferde kaydedilebilir.",
- "en": "Dedicated contact tab and Save all for shortcuts.",
- "ar": "تبويب مستقل للتواصل مع المسؤول وحفظ جميع الاختصارات دفعة واحدة."
+ "tr": "Danışman, çevrim içi yanıt alınamazsa Windows üzerinde kurulu Qwen3.5 9B modelini kullanır.",
+ "en": "The advisor can use local Qwen3.5 9B on Windows when online service is unavailable.",
+ "ar": "يستخدم المستشار نموذج Qwen المحلي على ويندوز عند تعذر الخدمة عبر الإنترنت."
 }
