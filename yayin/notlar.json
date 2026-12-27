@@ -1,5 +1,5 @@
 {
- "tr": "Kayıt geçmişi ve geri alma, eşitleme çakışmalarını karşılaştırma, onaylı çeviriler, rapor profilleri ve çeviri araması eklendi.",
- "ar": "أضيف سجل التغييرات والتراجع ومقارنة تعارضات المزامنة والترجمات المعتمدة وملفات التقارير والبحث في الترجمة.",
- "en": "Added entry history and undo, sync conflict comparison, approved translations, report profiles and translation search."
+ "tr": "Sürekli işlere düzenlenebilir kısayollar eklendi. Biten işleri istediğiniz gün yeniden başlatabilir, kısayolları ayarlardan gizleyebilirsiniz.",
+ "en": "Edit, hide and restart recurring tasks from day shortcuts.",
+ "ar": "يمكن تعديل اختصارات الأعمال المستمرة وإخفاؤها واستئناف العمل في اليوم المختار."
 }
