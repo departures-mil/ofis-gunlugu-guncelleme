@@ -1,5 +1,5 @@
 {
- "tr": "Sürekli iş ve kısayolları ayarlarına Sil seçeneği eklendi.",
- "en": "Recurring shortcuts can now be deleted from settings.",
- "ar": "يمكن حذف اختصارات الأعمال المستمرة من الإعدادات."
+ "tr": "Admin ile iletişim ayrı sekmeye taşındı. Tüm kısayollar tek seferde kaydedilebilir.",
+ "en": "Dedicated contact tab and Save all for shortcuts.",
+ "ar": "تبويب مستقل للتواصل مع المسؤول وحفظ جميع الاختصارات دفعة واحدة."
 }
