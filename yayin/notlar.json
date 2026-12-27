@@ -1,5 +1,5 @@
 {
- "tr": "Eşitleme son kaydedilen kısayol listesini adı, sırası ve görünürlüğüyle birlikte uygular.",
- "en": "Sync uses the most recently edited shortcut list, including names, order and visibility.",
- "ar": "تتم مزامنة آخر قائمة اختصارات تم تعديلها بما فيها الأسماء والترتيب والظهور."
+ "tr": "Eşitleme son kaydedilen kısayol listesini adı, sırası ve görünürlüğüyle birlikte uygular. Güncellemede alttaki küçük bildirim gösterilir.",
+ "en": "Sync uses the most recently edited shortcut list, including names, order and visibility. Updates appear in the small bottom banner.",
+ "ar": "تتم مزامنة آخر قائمة اختصارات تم تعديلها بما فيها الأسماء والترتيب والظهور. تظهر التحديثات في الشريط الصغير أسفل الشاشة."
 }
