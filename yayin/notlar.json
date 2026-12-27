@@ -1,5 +1,5 @@
 {
- "tr": "Danışman, çevrim içi yanıt alınamazsa Windows üzerinde kurulu Qwen3.5 9B modelini kullanır.",
- "en": "The advisor can use local Qwen3.5 9B on Windows when online service is unavailable.",
- "ar": "يستخدم المستشار نموذج Qwen المحلي على ويندوز عند تعذر الخدمة عبر الإنترنت."
+ "tr": "Sürekli iş kısayolları, görev kişileri, ortak şablonlar ve rapor tercihleri Wi-Fi ve bulut eşitlemesine eklendi.",
+ "en": "Paired devices sync recurring shortcuts, task contacts, journal templates and report preferences.",
+ "ar": "مزامنة اختصارات الأعمال وجهات المهام والقوالب وتفضيلات التقارير بين الأجهزة."
 }
