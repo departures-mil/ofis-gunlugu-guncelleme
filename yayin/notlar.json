@@ -1,5 +1,5 @@
 {
- "tr": "Eşitleme son kaydedilen kısayol listesini adı, sırası ve görünürlüğüyle birlikte uygular. Güncellemede alttaki küçük bildirim gösterilir.",
- "en": "Sync uses the most recently edited shortcut list, including names, order and visibility. Updates appear in the small bottom banner.",
- "ar": "تتم مزامنة آخر قائمة اختصارات تم تعديلها بما فيها الأسماء والترتيب والظهور. تظهر التحديثات في الشريط الصغير أسفل الشاشة."
+ "tr": "Aylık raporda çevrilen satırlar geldikçe görünür. Sayı, saat ve kod farkları işaretlenir. Kısayol sabitleme, sıralama, gruplama, geri alma, eşitleme özeti ve durum filtresi eklendi.",
+ "en": "Monthly reports show translated lines progressively. Review number, time and code differences. Pin, order, group and undo shortcut edits. Added sync summary and search status filter.",
+ "ar": "تظهر سطور التقرير المترجمة تدريجيًا وتُعلّم اختلافات الأرقام والأوقات والرموز. تمت إضافة تثبيت الاختصارات وترتيبها وتجميعها والتراجع وملخص المزامنة وتصفية البحث حسب الحالة."
 }
