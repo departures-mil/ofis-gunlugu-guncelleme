@@ -1,5 +1,5 @@
 {
- "tr": "Masaüstünde günlük kayıtları sürükleyerek yeniden sıralama iyileştirildi.",
- "en": "Dragging daily entries into a new order on desktop is more reliable.",
- "ar": "تم تحسين إعادة ترتيب السجلات اليومية بالسحب على سطح المكتب."
+ "tr": "Eşleşmiş cihazlar aynı ağda haberleştiğinde Wi-Fi eşitlemesi tercih edilir. Bağlantı kesildiğinde yapılandırılmış Firebase eşitlemesi otomatik devreye girer.",
+ "en": "Prefer local sync with a reachable paired device and resume configured Firebase sync when the local link is lost.",
+ "ar": "تُفضّل المزامنة المحلية مع الجهاز المقترن عند توفره وتُستأنف مزامنة Firebase المهيأة عند انقطاع الاتصال المحلي."
 }
