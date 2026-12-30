@@ -1,5 +1,5 @@
 {
- "tr": "Aylık raporda çevrilen satırlar geldikçe görünür. Sayı, saat ve kod farkları işaretlenir. Kısayol sabitleme, sıralama, gruplama, geri alma, eşitleme özeti ve durum filtresi eklendi.",
- "en": "Monthly reports show translated lines progressively. Review number, time and code differences. Pin, order, group and undo shortcut edits. Added sync summary and search status filter.",
- "ar": "تظهر سطور التقرير المترجمة تدريجيًا وتُعلّم اختلافات الأرقام والأوقات والرموز. تمت إضافة تثبيت الاختصارات وترتيبها وتجميعها والتراجع وملخص المزامنة وتصفية البحث حسب الحالة."
+ "tr": "Masaüstünde günlük kayıtları sürükleyerek yeniden sıralama iyileştirildi.",
+ "en": "Dragging daily entries into a new order on desktop is more reliable.",
+ "ar": "تم تحسين إعادة ترتيب السجلات اليومية بالسحب على سطح المكتب."
 }
