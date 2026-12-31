@@ -1,0 +1,5 @@
+{
+ "tr": "Windows'ta Kapat pencereyi tepsiye gizler. Tepsi menüsünden açabilir veya tamamen çıkabilirsiniz. Android'de Kapat görevi arka plana alır, Geri önce açık iletişim kutusunu kapatır.",
+ "en": "Close hides the Windows window to the tray. Open or quit from the tray menu. On Android, Close backgrounds the task and Back dismisses the current dialog first.",
+ "ar": "يخفي زر الإغلاق نافذة ويندوز في منطقة الإعلام. يمكن فتحها أو إنهاء التطبيق من القائمة. في أندرويد ينتقل التطبيق إلى الخلفية ويغلق زر الرجوع مربع الحوار أولا."
+}
