@@ -1,0 +1,5 @@
+{
+ "tr": "Gün çevirisi ağ kesintilerinde yerel modele geçer. Bağlantı geri geldiğinde kalan satırlar çevrimiçi devam eder. Yerel Qwen kayıtlı bilgisayar eşleşmesini kullanır.",
+ "en": "Day translation retries online after reconnecting and uses a saved computer pairing for local Qwen.",
+ "ar": "تستأنف ترجمة اليوم عبر الإنترنت عند عودة الاتصال وتستخدم الاقتران المحفوظ للوصول إلى النموذج المحلي."
+}
