@@ -1,0 +1,5 @@
+{
+ "tr": "Belgeleri Birleştir dosya sayısı ve toplam boyut kotası olmadan çalışır. Tercüme Kontrol tek belgeyi seçilen dilde gözden geçirir ve DOCX düzeltmelerini işaretler. Android büyük belgeleri parçalar halinde kaydeder.",
+ "en": "Merge documents without a file-count or aggregate size quota. Review one document in your chosen language with tracked DOCX edits. Android writes large document exports in chunks.",
+ "ar": "دمج المستندات دون حصة لعدد الملفات أو مجموع أحجامها، ومراجعة مستند واحد باللغة المختارة مع تتبع تعديلات Word. يحفظ أندرويد المستندات الكبيرة على دفعات."
+}
