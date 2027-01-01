@@ -1,0 +1,5 @@
+{
+ "tr": "Gün çevirisinde Arapça imza ve teknik veriler korunur. Eksik satırlar yeniden denenirken doğrulanmış çeviriler önizlemede görünür.",
+ "en": "Day translation preserves Arabic signatures and technical data and shows verified rows when another row needs a retry.",
+ "ar": "تحافظ ترجمة اليوم على التوقيع العربي والبيانات التقنية وتعرض الأسطر المترجمة عند تعذر إكمال سطر آخر."
+}
