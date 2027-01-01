@@ -1,0 +1,5 @@
+{
+ "tr": "Belgeleri Birleştir dosya sayısı ve toplam boyut kotası olmadan çalışır. Tercüme Kontrol tek belgeyi seçilen dilde gözden geçirir ve DOCX düzeltmelerini işaretler.",
+ "en": "Merge documents without a file-count or aggregate size quota. Review one document in your chosen language with tracked DOCX edits.",
+ "ar": "دمج المستندات دون حصة لعدد الملفات أو مجموع أحجامها، ومراجعة مستند واحد باللغة المختارة مع تتبع تعديلات Word."
+}
