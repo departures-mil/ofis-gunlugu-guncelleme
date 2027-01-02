@@ -1,0 +1,5 @@
+{
+ "tr": "Günü çevir işleminde yerel modelin satır yanıtları denetlenir ve özel adlar korunur.",
+ "en": "Day translation validates local model responses and preserves names per row.",
+ "ar": "تتحقق ترجمة اليوم من استجابة النموذج المحلي لكل سطر وتحافظ على الأسماء."
+}
